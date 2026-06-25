@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Editkaro.in Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Editkaro.in</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home" class="hero">
+
+    <h1>Editkaro.in</h1>
+
+    <p>
+        Professional Video Editing &
+        Social Media Marketing Agency
+    </p>
+
+    <form class="email-form">
+        <input type="email" placeholder="Enter Your Email" required>
+        <button type="submit">Subscribe</button>
+    </form>
+
+</section>
+
+<section id="portfolio">
+
+<h2 class="section-title">Our Portfolio</h2>
+
+<div class="filters">
+
+<button onclick="filterVideos('all')">All</button>
+
+<button onclick="filterVideos('short')">Short Form</button>
+
+<button onclick="filterVideos('long')">Long Form</button>
+
+<button onclick="filterVideos('gaming')">Gaming</button>
+
+<button onclick="filterVideos('football')">Football</button>
+
+<button onclick="filterVideos('ecommerce')">eCommerce</button>
+
+<button onclick="filterVideos('documentary')">Documentary</button>
+
+<button onclick="filterVideos('color')">Color Grading</button>
+
+<button onclick="filterVideos('anime')">Anime</button>
+
+<button onclick="filterVideos('ads')">Ads</button>
+
+</div>
+
+<div class="portfolio">
+
+<div class="card short">
+<video controls muted>
+<source src="videos/short1.mp4" type="video/mp4">
+</video>
+<h3>Short Form Video</h3>
+</div>
+
+<div class="card long">
+<video controls muted>
+<source src="videos/long1.mp4" type="video/mp4">
+</video>
+<h3>Long Form Video</h3>
+</div>
+
+<div class="card gaming">
+<video controls muted>
+<source src="videos/gaming1.mp4" type="video/mp4">
+</video>
+<h3>Gaming Video</h3>
+</div>
+
+<div class="card football">
+<video controls muted>
+<source src="videos/football1.mp4" type="video/mp4">
+</video>
+<h3>Football Edit</h3>
+</div>
+
+<div class="card ecommerce">
+<video controls muted>
+<source src="videos/ecommerce1.mp4" type="video/mp4">
+</video>
+<h3>eCommerce Ad</h3>
+</div>
+
+<div class="card documentary">
+<video controls muted>
+<source src="videos/documentary1.mp4" type="video/mp4">
+</video>
+<h3>Documentary Style</h3>
+</div>
+
+<div class="card color">
+<video controls muted>
+<source src="videos/color1.mp4" type="video/mp4">
+</video>
+<h3>Color Grading</h3>
+</div>
+
+<div class="card anime">
+<video controls muted>
+<source src="videos/anime1.mp4" type="video/mp4">
+</video>
+<h3>Anime Edit</h3>
+</div>
+
+<div class="card ads">
+<video controls muted>
+<source src="videos/ad1.mp4" type="video/mp4">
+</video>
+<h3>Advertisement</h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About Us</h2>
+
+<p>
+Editkaro.in is a creative video editing and
+social media marketing agency helping
+brands and creators grow online through
+high-quality content.
+</p>
+
+<h3>Our Mission</h3>
+
+<p>
+To deliver engaging and impactful digital
+content that drives audience engagement.
+</p>
+
+<h3>Our Vision</h3>
+
+<p>
+To become one of India's leading creative
+content agencies.
+</p>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<form id="contactForm">
+
+<input type="text"
+placeholder="Full Name"
+required>
+
+<input type="email"
+placeholder="Email Address"
+required>
+
+<input type="tel"
+placeholder="Phone Number"
+required>
+
+<textarea
+placeholder="Message"
+rows="5"
+required></textarea>
+
+<button type="submit">
+Send Message
+</button>
+
+</form>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Editkaro.in
+All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

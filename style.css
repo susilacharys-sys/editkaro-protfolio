@@ -1,0 +1,243 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+/* Navbar */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+    color:#ff4d4d;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#ff4d4d;
+}
+
+/* Hero */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#ff4d4d;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:20px;
+}
+
+.email-form{
+    margin-top:25px;
+}
+
+.email-form input{
+    padding:12px;
+    width:260px;
+    border:none;
+    border-radius:5px;
+}
+
+.email-form button{
+    padding:12px 20px;
+    border:none;
+    background:#ff4d4d;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Section */
+
+.section-title{
+    text-align:center;
+    margin-top:40px;
+    margin-bottom:20px;
+    color:#ff4d4d;
+}
+
+.filters{
+    text-align:center;
+    margin:20px;
+}
+
+.filters button{
+    padding:10px 20px;
+    margin:5px;
+    border:none;
+    border-radius:5px;
+    background:#ff4d4d;
+    color:white;
+    cursor:pointer;
+}
+
+.filters button:hover{
+    opacity:.8;
+}
+
+/* Portfolio */
+
+.portfolio{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card video{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    text-align:center;
+}
+
+/* About */
+
+#about{
+    padding:60px 10%;
+    text-align:center;
+}
+
+#about h2{
+    color:#ff4d4d;
+    margin-bottom:20px;
+}
+
+#about h3{
+    margin-top:20px;
+}
+
+/* Contact */
+
+#contact{
+    padding:60px 10%;
+    text-align:center;
+}
+
+#contact h2{
+    color:#ff4d4d;
+    margin-bottom:20px;
+}
+
+#contact form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+#contact input,
+#contact textarea{
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+#contact button{
+    padding:12px;
+    background:#ff4d4d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+    }
+
+    nav ul{
+        margin-top:10px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .email-form input{
+        width:100%;
+        margin-bottom:10px;
+    }
+
+}
